@@ -1,0 +1,23 @@
+Phase,Data Quality Issue,Affected Records or Columns,Cleaning Decision
+1,Duplicate transactions,30000,Removed duplicate records
+1,Missing delivery dates,399817,Retained missing values to avoid artificial dates
+1,Missing seller ratings,Not confirmed,Median imputation
+1,Missing customer ratings,200254,Category-wise median imputation
+1,Missing payment modes,333422,Replaced with UNKNOWN
+2,Date formats,3 columns,Converted to datetime
+2,Boolean values,3 columns,Standardized into 0 and 1
+2,String whitespace,All string columns,Removed leading and trailing spaces
+2,Categorical values,10 columns,Standardized capitalization and state names
+3,Invalid delivery dates,32210,Replaced delivery dates and days with missing values
+3,Final price mismatches,90578,Recalculated final prices
+3,Negative discounts,95205,Replaced with category-wise median
+3,Discounts above 100%,95411,Replaced with category-wise median
+3,Return reason inconsistencies,0,No correction required
+3,Return date inconsistencies,0,No correction required
+3,Delivery days mismatches,0,Recalculated using valid dates
+4,Negative shipping costs,10003,Retained and flagged for investigation
+4,Negative discounts,95205,Already corrected in Phase 3
+4,Negative prices,0,No removal required
+4,Extreme session durations,0,Checked and created anomaly flag
+4,Zero GST amounts,0,No correction required
+4,Extreme product prices,0,Checked and created anomaly flag
