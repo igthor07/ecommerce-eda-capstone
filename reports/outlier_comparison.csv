@@ -1,0 +1,12 @@
+Data Quality Issue,Before Correction,After Correction
+Duplicate Transactions,30000,0
+Invalid Delivery Dates,516384,0
+Final Price Mismatches (Valid Discounts),90578,0
+Negative Discounts,95205,0
+Discounts Above 100%,95411,0
+Negative Shipping Costs,10003,10003
+Negative Product Prices,0,0
+Negative Final Prices,0,0
+Extreme Session Durations,0,0
+Zero GST Amounts,0,0
+Extreme Product Prices,0,0

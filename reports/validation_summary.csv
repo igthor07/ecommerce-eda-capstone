@@ -1,0 +1,12 @@
+Validation Check,Passed,Status
+Unique transaction IDs,True,PASS
+No missing transaction IDs,True,PASS
+No duplicate records,True,PASS
+Valid discount percentages,True,PASS
+No negative product prices,True,PASS
+No negative final prices,True,PASS
+No invalid delivery dates,True,PASS
+No negative delivery days,True,PASS
+No missing seller ratings,True,PASS
+No missing customer ratings,True,PASS
+No missing payment modes,True,PASS
