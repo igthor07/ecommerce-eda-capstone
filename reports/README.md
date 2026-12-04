@@ -1,0 +1,3 @@
+# Reports and audit evidence
+
+The three PDFs summarize saved notebook outputs, not an independent rerun. The three comparison/validation CSV files are the user-supplied exports. `cleaning_log.csv` is reconstructed from the actual saved base cleaning cell outputs (cells 27–97, zero-based), rather than copied from the notebook's hardcoded log in cell 99. In particular, actual base outputs report 516,384 invalid delivery dates, 500,163 duration mismatches and 200,254 missing seller ratings; cell 99 lists conflicting values. The 32,210 invalid delivery dates in Section D refer to its alternative date conversion. The new script writes fresh audit outputs to `data/generated_reports/`, not over these historical files.
